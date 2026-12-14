@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:toku_app/components/list_item.dart';
 import 'package:toku_app/models/item.dart';
 
@@ -7,48 +7,48 @@ class PhrasesPage extends StatelessWidget {
   final List<Item> phrases = const [
     Item(
       sound: 'what_is_your_name.wav',
-      JpName: 'Namae wa nandesu ka',
-      EnName: 'What is your name',
+      jpName: 'Namae wa nandesu ka',
+      enName: 'What is your name',
     ),
     Item(
       sound: 'how_are_you_feeling.wav',
-      JpName: 'Go kibun wa ikagadesu ka',
-      EnName: 'How are you feeling',
+      jpName: 'Go kibun wa ikagadesu ka',
+      enName: 'How are you feeling',
     ),
     Item(
       sound: 'are_you_coming.wav',
-      JpName: 'Kimasu ka',
-      EnName: 'Are you coming',
+      jpName: 'Kimasu ka',
+      enName: 'Are you coming',
     ),
     Item(
       sound: 'dont_forget_to_subscribe.wav',
-      JpName: 'Kōdoku suru koto o wasurenaide kudasai',
-      EnName: 'Dont forget to subscribe',
+      jpName: 'Kōdoku suru koto o wasurenaide kudasai',
+      enName: 'Dont forget to subscribe',
     ),
     Item(
       sound: 'i_love_anime.wav',
-      JpName: 'Namae wa nandesu ka',
-      EnName: 'I love anime',
+      jpName: 'Namae wa nandesu ka',
+      enName: 'I love anime',
     ),
     Item(
       sound: 'i_love_programming.wav',
-      JpName: 'Watashi wa puroguramingu daisukidesu',
-      EnName: 'I love programming',
+      jpName: 'Watashi wa puroguramingu daisukidesu',
+      enName: 'I love programming',
     ),
     Item(
       sound: 'programming_is_easy.wav',
-      JpName: 'Puroguramingu wa kantandesu',
-      EnName: 'Programming is easy',
+      jpName: 'Puroguramingu wa kantandesu',
+      enName: 'Programming is easy',
     ),
     Item(
       sound: 'where_are_you_going.wav',
-      JpName: 'Doko ni iku no',
-      EnName: 'Where are you going',
+      jpName: 'Doko ni iku no',
+      enName: 'Where are you going',
     ),
     Item(
       sound: 'yes_im_coming.wav',
-      JpName: 'Hai watashi wa kite imasu',
-      EnName: 'Yes iam coming',
+      jpName: 'Hai watashi wa kite imasu',
+      enName: 'Yes iam coming',
     ),
   ];
 
@@ -58,7 +58,7 @@ class PhrasesPage extends StatelessWidget {
       appBar: AppBar(
         shadowColor: Colors.white,
         backgroundColor: Colors.teal,
-        title:  Text(
+        title:  const Text(
           'Phrases',
           style: TextStyle(
             fontSize: 18,

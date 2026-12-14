@@ -1,5 +1,5 @@
 //
-// import 'package:flutter/material.dart';
+// import 'package:material_ui/material_ui.dart';
 //
 // // class Category extends StatelessWidget {
 // //    Category({required this.text, required this.onTap,required this.color});
@@ -71,10 +71,10 @@
 //     );
 //   }
 // }
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class Category extends StatelessWidget {
-  const Category({super.key,required this.text, required this.color, required this.onTap, @required this.iconImage,});
+  const Category({super.key,required this.text, required this.color, required this.onTap, this.iconImage,});
 
   final String text;
   final Color color ;
@@ -97,16 +97,20 @@ class Category extends StatelessWidget {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
+                // Two lines at 18px instead of unbounded text at 24px: the
+                // label wraps and the column overflowed the 150px card by 22px.
                 Text(
                   text,
                   textAlign: TextAlign.center,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
-                      fontSize: 24,
+                      fontSize: 18,
                       fontWeight: FontWeight.bold,
                       color: Colors.white),
                 ),
                 const SizedBox(
-                  height: 10,
+                  height: 8,
                 ),
                 CircleAvatar(
                   radius: 30,

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:toku_app/components/list_item.dart';
 import 'package:toku_app/models/item.dart';
 
@@ -8,50 +8,50 @@ class ColorsPage extends StatelessWidget {
     Item(
       sound: 'black.wav',
       image: 'assets/images/colors/color_black.png',
-      JpName: 'Baruku',
-      EnName: 'Black',
+      jpName: 'Baruku',
+      enName: 'Black',
     ),
     Item(
         sound: 'brown.wav',
         image: 'assets/images/colors/color_brown.png',
-        JpName: 'Chairo',
-        EnName: 'Brown'
+        jpName: 'Chairo',
+        enName: 'Brown'
     ),
     Item(
         sound: 'dusty yellow.wav',
         image: 'assets/images/colors/color_dusty_yellow.png',
-        JpName: 'Hokori ppoi kiiro',
-        EnName: 'Dusty Yellow'
+        jpName: 'Hokori ppoi kiiro',
+        enName: 'Dusty Yellow'
     ),
     Item(
         sound: 'gray.wav',
         image: 'assets/images/colors/color_gray.png',
-        JpName: 'Gurē',
-        EnName: 'Grey'
+        jpName: 'Gurē',
+        enName: 'Grey'
     ),
     Item(
         sound: 'green.wav',
         image: 'assets/images/colors/color_green.png',
-        JpName: 'Midori',
-        EnName: 'Green'
+        jpName: 'Midori',
+        enName: 'Green'
     ),
     Item(
         sound: 'red.wav',
         image: 'assets/images/colors/color_red.png',
-        JpName: 'Aka',
-        EnName: 'Red'
+        jpName: 'Aka',
+        enName: 'Red'
     ),
     Item(
         sound: 'white.wav',
         image: 'assets/images/colors/color_white.png',
-        JpName: 'Shiro',
-        EnName: 'White'
+        jpName: 'Shiro',
+        enName: 'White'
     ),
     Item(
       sound: 'yellow.wav',
       image: 'assets/images/colors/yellow.png',
-      JpName: 'Kiiro',
-      EnName: 'Yellow',
+      jpName: 'Kiiro',
+      enName: 'Yellow',
     ),
 
   ];
@@ -62,7 +62,7 @@ class ColorsPage extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.teal,
-        title: Text('Colors', style: TextStyle(fontSize: 18, ),),
+        title: const Text('Colors', style: TextStyle(fontSize: 18, ),),
       ),
       body: ListView.builder(
           itemCount: colors.length,

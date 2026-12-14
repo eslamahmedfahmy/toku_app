@@ -1,11 +1,10 @@
-import 'package:flutter/material.dart';
 
 class Item {
   final String? image;
-  final String JpName;
-  final String EnName;
+  final String jpName;
+  final String enName;
   final String sound;
 
 
-  const Item ( {@required this.image, required this.JpName, required this.EnName,required this.sound });
+  const Item ( {this.image, required this.jpName, required this.enName,required this.sound });
 }
