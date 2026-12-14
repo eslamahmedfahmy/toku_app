@@ -1,5 +1,5 @@
 //
-// import 'package:flutter/material.dart';
+// import 'package:material_ui/material_ui.dart';
 // import 'package:toku_app/components/list_item.dart';
 // import 'package:toku_app/models/item.dart';
 //
@@ -10,62 +10,62 @@
 //       Item (
 //         sound: 'number_one_sound.mp3',
 //         image: 'assets/images/numbers/number_one.png',
-//         JpName: 'ichi',
-//         EnName: 'one',
+//         jpName: 'ichi',
+//         enName: 'one',
 //       ),
 //       Item (
 //         sound: 'number_two_sound.mp3',
 //         image: 'assets/images/numbers/number_two.png',
-//         JpName: 'Ni',
-//         EnName: 'two',
+//         jpName: 'Ni',
+//         enName: 'two',
 //       ),
 //       Item (
 //         sound: 'number_three_sound.mp3',
 //         image: 'assets/images/numbers/number_three.png',
-//         JpName: 'San',
-//         EnName: 'three',
+//         jpName: 'San',
+//         enName: 'three',
 //       ),
 //       Item (
 //         sound: 'number_four_sound.mp3',
 //         image: 'assets/images/numbers/number_four.png',
-//         JpName: 'Shi',
-//         EnName: 'four',
+//         jpName: 'Shi',
+//         enName: 'four',
 //       ),
 //       Item (
 //         sound: 'number_five_sound.mp3',
 //         image: 'assets/images/numbers/number_five.png',
-//         JpName: 'Go',
-//         EnName: 'five',
+//         jpName: 'Go',
+//         enName: 'five',
 //       ),
 //       Item (
 //         sound: 'number_six_sound.mp3',
 //         image: 'assets/images/numbers/number_six.png',
-//         JpName: 'Roku',
-//         EnName: 'six',
+//         jpName: 'Roku',
+//         enName: 'six',
 //       ),
 //       Item (
 //         sound: 'number_seven_sound.mp3',
 //         image: 'assets/images/numbers/number_seven.png',
-//         JpName: 'Sebun',
-//         EnName: 'seven',
+//         jpName: 'Sebun',
+//         enName: 'seven',
 //       ),
 //       Item (
 //         sound: 'number_eight_sound.mp3',
 //         image: 'assets/images/numbers/number_eight.png',
-//         JpName: 'Hachi',
-//         EnName: 'eight',
+//         jpName: 'Hachi',
+//         enName: 'eight',
 //       ),
 //       Item (
 //         sound: 'number_nine_sound.mp3',
 //         image: 'assets/images/numbers/number_nine.png',
-//         JpName: 'Kyu',
-//         EnName: 'nine',
+//         jpName: 'Kyu',
+//         enName: 'nine',
 //       ),
 //       Item (
 //         sound: 'number_ten_sound.mp3',
 //         image: 'assets/images/numbers/number_ten.png',
-//         JpName: 'Ju',
-//         EnName: 'ten',
+//         jpName: 'Ju',
+//         enName: 'ten',
 //       ),
 //
 //     ];
@@ -88,7 +88,7 @@
 //   }
 // }
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:toku_app/components/list_item.dart';
 import 'package:toku_app/models/item.dart';
 
@@ -99,62 +99,62 @@ class NumbersPage extends StatelessWidget {
     Item (
       sound: 'number_one_sound.mp3',
       image: 'assets/images/numbers/number_one.png',
-      JpName: 'ichi',
-      EnName: 'one',
+      jpName: 'ichi',
+      enName: 'one',
     ),
     Item (
       sound: 'number_two_sound.mp3',
       image: 'assets/images/numbers/number_two.png',
-      JpName: 'Ni',
-      EnName: 'two',
+      jpName: 'Ni',
+      enName: 'two',
     ),
     Item (
       sound: 'number_three_sound.mp3',
       image: 'assets/images/numbers/number_three.png',
-      JpName: 'San',
-      EnName: 'three',
+      jpName: 'San',
+      enName: 'three',
     ),
     Item (
       sound: 'number_four_sound.mp3',
       image: 'assets/images/numbers/number_four.png',
-      JpName: 'Shi',
-      EnName: 'four',
+      jpName: 'Shi',
+      enName: 'four',
     ),
     Item (
       sound: 'number_five_sound.mp3',
       image: 'assets/images/numbers/number_five.png',
-      JpName: 'Go',
-      EnName: 'five',
+      jpName: 'Go',
+      enName: 'five',
     ),
     Item (
       sound: 'number_six_sound.mp3',
       image: 'assets/images/numbers/number_six.png',
-      JpName: 'Roku',
-      EnName: 'six',
+      jpName: 'Roku',
+      enName: 'six',
     ),
     Item (
       sound: 'number_seven_sound.mp3',
       image: 'assets/images/numbers/number_seven.png',
-      JpName: 'Sebun',
-      EnName: 'seven',
+      jpName: 'Sebun',
+      enName: 'seven',
     ),
     Item (
       sound: 'number_eight_sound.mp3',
       image: 'assets/images/numbers/number_eight.png',
-      JpName: 'Hachi',
-      EnName: 'eight',
+      jpName: 'Hachi',
+      enName: 'eight',
     ),
     Item (
       sound: 'number_nine_sound.mp3',
       image: 'assets/images/numbers/number_nine.png',
-      JpName: 'Kyu',
-      EnName: 'nine',
+      jpName: 'Kyu',
+      enName: 'nine',
     ),
     Item (
       sound: 'number_ten_sound.mp3',
       image: 'assets/images/numbers/number_ten.png',
-      JpName: 'Ju',
-      EnName: 'ten',
+      jpName: 'Ju',
+      enName: 'ten',
     ),
 
   ];

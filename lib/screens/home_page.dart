@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:toku_app/components/category.dart';
 import 'package:toku_app/screens/colors_page.dart';
 import 'package:toku_app/screens/family_members_page.dart';
@@ -20,7 +20,7 @@ class HomePage extends StatelessWidget {
           style: TextStyle(color:Colors.white,fontSize: 28, fontWeight: FontWeight.bold),
         ),
         centerTitle: true,
-        backgroundColor: Color(0xff1b1866),
+        backgroundColor: const Color(0xff1b1866),
       ),
       body: Column(
         mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -29,7 +29,7 @@ class HomePage extends StatelessWidget {
             padding: const EdgeInsets.only(bottom: 16),
             child: ClipRRect(
               borderRadius: BorderRadius.circular(30),
-              child: Container(
+              child: SizedBox(
                   width: 300,
                   height: 200,
                   child: Image.asset('assets/images/colors/study.png')),
@@ -121,7 +121,7 @@ class HomePage extends StatelessWidget {
                   onTap: () {
                     Navigator.push(context,
                         MaterialPageRoute(builder: (BuildContext context) {
-                          return NumbersPage();
+                          return const NumbersPage();
                         }));
                   },
                 ),
