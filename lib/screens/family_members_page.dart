@@ -4,7 +4,6 @@ import 'package:toku_app/models/item.dart';
 
 class FamilyMembersPage extends StatelessWidget {
   const FamilyMembersPage({Key? key}) : super(key: key);
-  // ليه هنا فى ال list حطينا final & const
   final List<Item> familyMembers = const [
     Item(
       sound: 'father.wav',

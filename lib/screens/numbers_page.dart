@@ -1,93 +1,3 @@
-//
-// import 'package:material_ui/material_ui.dart';
-// import 'package:toku_app/components/list_item.dart';
-// import 'package:toku_app/models/item.dart';
-//
-// class NumbersPage extends StatelessWidget {
-//     NumbersPage({Key? key}) : super(key: key);
-//
-//     final List<Item>  numbers = const[
-//       Item (
-//         sound: 'number_one_sound.mp3',
-//         image: 'assets/images/numbers/number_one.png',
-//         jpName: 'ichi',
-//         enName: 'one',
-//       ),
-//       Item (
-//         sound: 'number_two_sound.mp3',
-//         image: 'assets/images/numbers/number_two.png',
-//         jpName: 'Ni',
-//         enName: 'two',
-//       ),
-//       Item (
-//         sound: 'number_three_sound.mp3',
-//         image: 'assets/images/numbers/number_three.png',
-//         jpName: 'San',
-//         enName: 'three',
-//       ),
-//       Item (
-//         sound: 'number_four_sound.mp3',
-//         image: 'assets/images/numbers/number_four.png',
-//         jpName: 'Shi',
-//         enName: 'four',
-//       ),
-//       Item (
-//         sound: 'number_five_sound.mp3',
-//         image: 'assets/images/numbers/number_five.png',
-//         jpName: 'Go',
-//         enName: 'five',
-//       ),
-//       Item (
-//         sound: 'number_six_sound.mp3',
-//         image: 'assets/images/numbers/number_six.png',
-//         jpName: 'Roku',
-//         enName: 'six',
-//       ),
-//       Item (
-//         sound: 'number_seven_sound.mp3',
-//         image: 'assets/images/numbers/number_seven.png',
-//         jpName: 'Sebun',
-//         enName: 'seven',
-//       ),
-//       Item (
-//         sound: 'number_eight_sound.mp3',
-//         image: 'assets/images/numbers/number_eight.png',
-//         jpName: 'Hachi',
-//         enName: 'eight',
-//       ),
-//       Item (
-//         sound: 'number_nine_sound.mp3',
-//         image: 'assets/images/numbers/number_nine.png',
-//         jpName: 'Kyu',
-//         enName: 'nine',
-//       ),
-//       Item (
-//         sound: 'number_ten_sound.mp3',
-//         image: 'assets/images/numbers/number_ten.png',
-//         jpName: 'Ju',
-//         enName: 'ten',
-//       ),
-//
-//     ];
-//
-//   @override
-//   Widget build(BuildContext context) {
-//     return Scaffold(
-//       appBar: AppBar(
-//         title: const Text('Numbers'),
-//         backgroundColor: Colors.blueGrey,
-//       ),
-//       body:ListView.builder(
-//         itemCount: numbers.length,
-//           itemBuilder: (context , index)
-//           {
-//    return ListItem(number: numbers[index], color: Color(0xffEF9235), itemType: 'numbers,');
-//           }
-//       ),
-//     );
-//   }
-// }
-
 import 'package:material_ui/material_ui.dart';
 import 'package:toku_app/components/list_item.dart';
 import 'package:toku_app/models/item.dart';
@@ -95,68 +5,67 @@ import 'package:toku_app/models/item.dart';
 class NumbersPage extends StatelessWidget {
   const NumbersPage({Key? key}) : super(key: key);
 
-  final List<Item>  numbers = const[
-    Item (
+  final List<Item> numbers = const [
+    Item(
       sound: 'number_one_sound.mp3',
       image: 'assets/images/numbers/number_one.png',
       jpName: 'ichi',
       enName: 'one',
     ),
-    Item (
+    Item(
       sound: 'number_two_sound.mp3',
       image: 'assets/images/numbers/number_two.png',
       jpName: 'Ni',
       enName: 'two',
     ),
-    Item (
+    Item(
       sound: 'number_three_sound.mp3',
       image: 'assets/images/numbers/number_three.png',
       jpName: 'San',
       enName: 'three',
     ),
-    Item (
+    Item(
       sound: 'number_four_sound.mp3',
       image: 'assets/images/numbers/number_four.png',
       jpName: 'Shi',
       enName: 'four',
     ),
-    Item (
+    Item(
       sound: 'number_five_sound.mp3',
       image: 'assets/images/numbers/number_five.png',
       jpName: 'Go',
       enName: 'five',
     ),
-    Item (
+    Item(
       sound: 'number_six_sound.mp3',
       image: 'assets/images/numbers/number_six.png',
       jpName: 'Roku',
       enName: 'six',
     ),
-    Item (
+    Item(
       sound: 'number_seven_sound.mp3',
       image: 'assets/images/numbers/number_seven.png',
       jpName: 'Sebun',
       enName: 'seven',
     ),
-    Item (
+    Item(
       sound: 'number_eight_sound.mp3',
       image: 'assets/images/numbers/number_eight.png',
       jpName: 'Hachi',
       enName: 'eight',
     ),
-    Item (
+    Item(
       sound: 'number_nine_sound.mp3',
       image: 'assets/images/numbers/number_nine.png',
       jpName: 'Kyu',
       enName: 'nine',
     ),
-    Item (
+    Item(
       sound: 'number_ten_sound.mp3',
       image: 'assets/images/numbers/number_ten.png',
       jpName: 'Ju',
       enName: 'ten',
     ),
-
   ];
 
   @override
@@ -173,36 +82,14 @@ class NumbersPage extends StatelessWidget {
       ),
       body: ListView.builder(
         itemCount: numbers.length,
-        itemBuilder: (context, index)
-        {
-          return ListItem (number: numbers[index], color: Colors.teal, itemType: 'numbers',);
+        itemBuilder: (context, index) {
+          return ListItem(
+            number: numbers[index],
+            color: Colors.teal,
+            itemType: 'numbers',
+          );
         },
-
-        // Item (number: numbers[0]),
-        // Item (number: numbers[1]),
-        // Item (number: numbers[2]),
-        // Item (number: numbers[3]),
-        // Item (number: numbers[4]),
-        // Item (number: numbers[5]),
-        // Item (number: numbers[6]),
-        // Item (number: numbers[7]),
-        // Item (number: numbers[8]),
-        // Item (number: numbers[9]),
       ),
     );
   }
-
-// دى بنستخدمها مع ال List view
-
-// List <Widget> getList(List <Number> numbers)
-// {
-//   List <Widget> itemsList =[];
-//   for (int i=0; i < numbers.length; i++)
-//   {
-//     itemsList.add (Item (number: numbers[i]));
-//   }
-//   return itemsList;
-// }
-
 }
-
