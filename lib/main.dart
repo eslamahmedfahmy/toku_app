@@ -1,8 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:toku_app/screens/home_page.dart';
 
-void main ()
-{
+void main() {
   runApp(const TokuApp());
 }
 
@@ -13,7 +12,7 @@ class TokuApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return const MaterialApp(
       debugShowCheckedModeBanner: false,
-      home:  HomePage(),
+      home: HomePage(),
     );
   }
 }

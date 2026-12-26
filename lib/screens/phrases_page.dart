@@ -54,11 +54,11 @@ class PhrasesPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return  Scaffold(
+    return Scaffold(
       appBar: AppBar(
         shadowColor: Colors.white,
         backgroundColor: Colors.teal,
-        title:  const Text(
+        title: const Text(
           'Phrases',
           style: TextStyle(
             fontSize: 18,
@@ -67,11 +67,12 @@ class PhrasesPage extends StatelessWidget {
       ),
       body: ListView.builder(
           itemCount: phrases.length,
-          itemBuilder: (context, index)
-          {
-            return PhraseItem(phrase: phrases[index],color: Colors.teal, itemType: 'phrases');
-          }
-      ),
+          itemBuilder: (context, index) {
+            return PhraseItem(
+                phrase: phrases[index],
+                color: Colors.teal,
+                itemType: 'phrases');
+          }),
     );
   }
 }

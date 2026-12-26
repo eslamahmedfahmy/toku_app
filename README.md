@@ -32,16 +32,12 @@ Android build targets minSdk 23.
 
 ## Checks
 
-The repository runs these on every push and pull request through GitHub Actions
-(`.github/workflows/flutter.yml`):
+```sh
+flutter analyze
+flutter test
+```
 
-- `flutter analyze` - clean, no issues.
-- `flutter test` - one widget test that builds the app and checks the home
-  screen comes up.
-- `flutter build apk --debug` - proves the Android build still works.
-
-Locally the same three pass, plus `flutter build web --release`, so the app also
-runs in a browser.
+Tests check the home screen, all bundled sound paths, and the retry message when playback fails. CI also checks the Android debug build.
 
 ## Screenshots
 
