@@ -3,7 +3,7 @@ import 'package:toku_app/components/list_item.dart';
 import 'package:toku_app/models/item.dart';
 
 class ColorsPage extends StatelessWidget {
-  const ColorsPage({Key? key}) : super(key: key);
+  const ColorsPage({super.key});
   final List<Item> colors = const [
     Item(
       sound: 'black.wav',
