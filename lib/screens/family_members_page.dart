@@ -3,7 +3,7 @@ import 'package:toku_app/components/list_item.dart';
 import 'package:toku_app/models/item.dart';
 
 class FamilyMembersPage extends StatelessWidget {
-  const FamilyMembersPage({Key? key}) : super(key: key);
+  const FamilyMembersPage({super.key});
   final List<Item> familyMembers = const [
     Item(
       sound: 'father.wav',

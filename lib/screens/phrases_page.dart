@@ -3,7 +3,7 @@ import 'package:toku_app/components/list_item.dart';
 import 'package:toku_app/models/item.dart';
 
 class PhrasesPage extends StatelessWidget {
-  const PhrasesPage({Key? key}) : super(key: key);
+  const PhrasesPage({super.key});
   final List<Item> phrases = const [
     Item(
       sound: 'what_is_your_name.wav',
